@@ -206,7 +206,7 @@ export function Hero() {
             </span>
           </h1>
           <p className="text-base md:text-lg font-medium text-muted-foreground max-w-xl">
-            2nd Information Technology @ HCMUS | Aspiring Full-stack Developer · Front-end Developer
+            2nd Information Technology @ HCMUS | Aspiring Full-Stack Developer · Front-End Developer
           </p>
 
           {/* Quick-Action CTA Bar */}
