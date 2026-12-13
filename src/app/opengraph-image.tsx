@@ -75,7 +75,7 @@ export default function OpenGraphImage() {
               color: "#f5b8cc",
             }}
           >
-            Pham Hung Khoi
+            Khoi Pham
           </div>
           <div
             style={{
