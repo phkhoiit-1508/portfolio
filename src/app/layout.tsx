@@ -16,6 +16,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://khoiphamdev.vercel.app"),
   title: "Pham Hung Khoi | Front-End & Aspiring Full-Stack Developer",
   description:
     "2nd-year Information Technology student at HCMUS, 1st Prize at Fessior DevCamp 2026. Building accessible, high-quality web applications with React, Next.js, and TypeScript.",
