@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Pham Hung Khoi | Front-End & Aspiring Full-Stack Developer";
+export const alt = "Khoi Pham | Software Engineer";
 
 export const size = {
   width: 1200,

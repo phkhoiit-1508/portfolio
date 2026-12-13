@@ -49,7 +49,7 @@ function MarqueeStrip({ items, className, rtl }: { items: string[]; className: s
   );
 }
 
-const NAME_TEXT = "Hung Khoi";
+const NAME_TEXT = "Khoi Pham";
 
 export function Hero() {
   const heroRef = useRef<HTMLElement>(null);

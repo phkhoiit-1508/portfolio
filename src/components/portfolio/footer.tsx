@@ -60,7 +60,7 @@ export function Footer() {
       </div>
 
       <div className="border-t border-border py-6 text-center text-xs text-[var(--text-3)]">
-        © 2026 Pham Hung Khoi. All rights reserved.
+        © 2026 Khoi Pham. All rights reserved.
       </div>
     </footer>
   );
