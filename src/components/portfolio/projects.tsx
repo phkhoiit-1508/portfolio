@@ -477,14 +477,22 @@ export function Projects() {
                     background: `linear-gradient(145deg, ${selected.accent}, color-mix(in srgb, ${selected.accent} 40%, #050505))`,
                   }}
                 >
-                  <div className="relative mx-auto max-w-xl">
-                    <Image
-                      src={currentShot.src}
-                      alt={`${selected.name} — ${currentShot.label}`}
-                      width={960}
-                      height={600}
-                      className="w-full h-auto max-h-[280px] object-contain drop-shadow-[0_24px_40px_rgba(0,0,0,0.75)]"
-                    />
+                  {/* All shots are mounted so switching tabs is instant; only opacity changes. */}
+                  <div className="relative mx-auto grid max-w-xl">
+                    {selected.gallery.map((shot, idx) => (
+                      <Image
+                        key={shot.src}
+                        src={shot.src}
+                        alt={`${selected.name} — ${shot.label}`}
+                        width={960}
+                        height={600}
+                        loading="eager"
+                        aria-hidden={idx !== activeShot}
+                        className={`col-start-1 row-start-1 w-full h-auto max-h-[280px] object-contain drop-shadow-[0_24px_40px_rgba(0,0,0,0.75)] transition-opacity duration-200 ${
+                          idx === activeShot ? "opacity-100" : "opacity-0 pointer-events-none"
+                        }`}
+                      />
+                    ))}
                   </div>
                   {selected.gallery.length > 1 && (
                     <div className="mt-4 flex flex-wrap justify-center gap-2">
